@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART PRODUCT DASHBOARD:</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Smart Product Dashboard</h1>
+
+        <div class="products" id="products"></div>
+
+        <div class="buttons">
+            <button onclick="showAllProducts()">Show All Products</button>
+            <button onclick="filterProducts()">Filter price > 1000</button>
+            <button onclick="mapProducts()">Map Product Names</button>
+            <button onclick="calculateTotal()">Reduce Total Price</button>
+        </div>
+
+        <div class="total" id="total"></div>
+    </div>
+</body>
+</html>
